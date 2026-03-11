@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+markdown
+language-tool-python
+pytest
+httpx
+python-multipart
